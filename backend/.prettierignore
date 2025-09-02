@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules
+
+# Build and output
+dist
+build
+coverage
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Package manager lock files (optional, since Prettier doesn't need to format them)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
